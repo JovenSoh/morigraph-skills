@@ -16,7 +16,7 @@ npx skills add JovenSoh/morigraph-skills
 | [product-photo-cleanup](skills/product-photo-cleanup/SKILL.md) | Background removal, white background, crop and resize | Free account |
 | [short-video-captions](skills/short-video-captions/SKILL.md) | 9:16 video from clips with burned-in captions and audio | Free account |
 
-Each skill connects morigraph (`https://morigraph.com/mcp`) if it is not connected yet, then walks the assistant through the task. Setup per app: https://morigraph.com/connect/
+Each skill connects morigraph (`https://morigraph.com/mcp`) if it is not connected yet, then walks the assistant through the task. Setup per app: https://morigraph.com/connect/?ref=skills
 
 Free editing tools cost nothing. Generation tools that cost credits are named in the skill, and the assistant asks before using them.
 
